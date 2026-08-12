@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <h1 class="header__title">TechVision</h1>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item">
+                        <a href="#hero" class="header__link">Главная</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#products" class="header__link">Товары</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#contacts" class="header__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <h2 class="hero__title">Добро пожаловать в TechVision</h2>
+                <p class="hero__text">
+                    Мы предлагаем качественную электронику по доступным ценам.
+                </p>
+                <div class="hero__actions">
+                    <button class="hero__button" id="moreButton">Подробнее</button>
+                    <button class="hero__button hero__button--secondary" id="themeButton">Тёмная тема</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2 class="about__title">Почему выбирают TechVision?</h2>
+                <p class="about__text">
+                    TechVision — один из крупнейших магазинов электроники, предлагающий широкий выбор ноутбуков, смартфонов, игровых устройств, аксессуаров, бытовой техники, умных часов, мониторов, клавиатур, мышек и множества других современных устройств. Мы сотрудничаем только с проверенными производителями, гарантируем качество продукции и помогаем каждому покупателю подобрать идеальное устройство для учебы, работы, программирования, дизайна, творчества и развлечений. Благодаря высокому уровню сервиса, выгодным ценам, регулярным акциям и быстрой доставке по всему Казахстану нам доверяют тысячи клиентов. Мы постоянно следим за новинками технологий и стараемся сделать современные устройства доступными каждому человеку.
+                </p>
+            </div>
+        </section>
+
+        <section class="cards" id="products">
+            <div class="container">
+                <h2 class="cards__title">Наши товары</h2>
+                <div class="cards__actions">
+                    <button class="cards__button" id="cheapProductsButton">Хит товары</button>
+                </div>
+                <div class="cards__list" id="products-list"></div>
+            </div>
+        </section>
+
+        <section class="cart" id="cart">
+            <div class="container">
+                <h2 class="cart__title">Корзина</h2>
+                <div id="cart-items" class="cart__items"></div>
+                <div class="cart__summary">
+                    <p class="cart__summary-item">Товаров: <span id="cart-count">0</span></p>
+                    <p class="cart__summary-item">Итого: <span id="cart-total">0 ₸</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contacts">
+            <div class="container">
+                <h2 class="contact-section__title">Оставьте свои данные</h2>
+                <p class="contact-section__text">Мы свяжемся с вами в ближайшее время.</p>
+
+                <form class="contact-form" id="contact-form-element">
+                    <label class="contact-form__field">
+                        <span>Имя</span>
+                        <input type="text" name="name" placeholder="Введите ваше имя" required>
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Телефон</span>
+                        <input type="tel" name="phone" placeholder="Введите номер телефона" required>
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Email</span>
+                        <input type="email" name="email" placeholder="Введите ваш email" required>
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Сообщение</span>
+                        <textarea name="message" rows="5" placeholder="Ваше сообщение" required></textarea>
+                    </label>
+
+                    <button class="contact-form__button" type="submit">Отправить</button>
+                    <p class="contact-form__status" id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h2 class="footer__title">Контакты</h2>
+            <p class="footer__text">Email: info@techvision.kz</p>
+            <p class="footer__text">Телефон: +7 (777) 123-45-67</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
